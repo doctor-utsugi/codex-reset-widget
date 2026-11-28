@@ -3,13 +3,13 @@
     "KPlugin": {
         "Authors": [
             {
-                "Name": "doctor-utsugi"
+                "Name": "Doctor Utsugi"
             }
         ],
         "Category": "Online Services",
         "Description": "When the next Codex usage reset is, or when the last one was",
         "Icon": "view-refresh",
-        "Id": "com.doctor-utsugi.codexreset",
+        "Id": "io.github.doctorutsugi.codexreset",
         "License": "MIT",
         "Name": "Codex Reset",
         "Version": "1.0.0",
